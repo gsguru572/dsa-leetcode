@@ -70,4 +70,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/gsguru572/dsa-leetcode/tree/master/0148-sort-list) |
+## Math
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/gsguru572/dsa-leetcode/tree/master/2413-smallest-even-multiple) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/gsguru572/dsa-leetcode/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
